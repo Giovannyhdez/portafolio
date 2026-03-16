@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Denylson Giovanny Segura Hernandez - Portafolio</title>
+        <link rel="stylesheet" href="style.css">
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <!-- AOS Animation -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    </head>
+    <body>
+        <!-- PRELOADER -->
+        <div id="preloader" class="preloader">
+            <div class="spinner"></div>
+        </div>
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="nav-logo">DG</a>
+                <ul class="nav-menu">
+                    <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                    <li><a href="#skills" class="nav-link">Habilidades</a></li>
+                    <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button id="theme-toggle" class="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- HEADER/HERO -->
+        <header>
+            <div class="hero" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1000 600%22><rect fill=%22%230a6cf1%22 width=%221000%22 height=%22600%22/></svg>')">
+                <div class="hero-content" data-aos="fade-up">
+                    <h1>Denylson Giovanny Segura Hernandez</h1>
+                    <h2>Analista de Datos | QA | Desarrollador Web</h2>
+                    <p>Código, Datos y Automatización para crear soluciones reales.</p>
+                    <div class="hero-btns">
+                        <a href="#proyectos" class="btn">ver proyectos</a>
+                        <a href="#contacto" class="btn-outline">Contacto</a>
+                    </div>
+                </div>
+                <div class="social-hero">
+                    <a href="https://github.com/Giovannyhdez" target="_blank" class="social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/denylson-giovanny-segura-hernandez-963a37397/" target="_blank" class="social-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:geovannyh636@gmail.com" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!--SOBRE MI -->
+            <section id="sobre-mi" data-aos="fade-up">
+                <h2><i class="fas fa-user"></i> Sobre Mí</h2>
+                <p>
+                    Ingeniero en sistemas con experiencia en desarrollo web, bases de datos y sistemas CRM.
+                    Me gusta aprender por mi cuenta, mejorar procesos y asegurar la calidad técnica de los
+                    proyectos en los que participo.
+                </p>
+            </section>
+            
+            <!--SKILLS-->
+            <section id="skills" data-aos="fade-up">
+                <h2><i class="fas fa-cogs"></i> Habilidades</h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-aos="zoom-in">
+                        <i class="fas fa-code"></i>
+                        <strong>Lenguajes</strong>
+                        <p>HTML, CSS, JavaScript, Python, SQL, C++</p>
+                    </div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                        <i class="fas fa-database"></i>
+                        <strong>Bases de Datos</strong>
+                        <p>SQL Server, Migración de datos</p>
+                    </div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="fas fa-tools"></i>
+                        <strong>Herramientas</strong>
+                        <p>Power BI, GitHub, VS Code, Postman</p>
+                    </div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
+                        <i class="fas fa-check-circle"></i>
+                        <strong>Metodología</strong>
+                        <p>QA Testing, Reportes, Casos de pruebas</p>
+                    </div>
+                </div>
+            </section>
+            <!--PROYECTOS-->
+            <section id="proyectos" data-aos="fade-up">
+                <h2><i class="fas fa-project-diagram"></i> Proyectos</h2>
+                
+                <!-- Filtro de Proyectos -->
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="fullstack">FullStack</button>
+                    <button class="filter-btn" data-filter="dashboard">Dashboard</button>
+                </div>
+                
+                <div class="proyectos-grid">
+                    <div class="card" data-category="fullstack" data-aos="zoom-in">
+                        <div class="card-header">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Mini CRM de clientes</h3>
+                        <p>Sistema Web para registrar, editar y eliminar clientes. Ideal para negocios pequeños.</p>
+                        <div class="tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                            <span>Node.js</span>
+                            <span>SQL</span>
+                        </div>
+                        <button class="btn-modal" data-project="crm">Ver Detalles</button>
+                    </div>
+                    
+                    <div class="card" data-category="web" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card-header">
+                            <i class="fas fa-window-maximize"></i>
+                        </div>
+                        <h3>Landing Page</h3>
+                        <p>Página moderna con secciones de servicios, contactos y testimonios.</p>
+                        <div class="tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                        <button class="btn-modal" data-project="landing">Ver Detalles</button>
+                    </div>
+                    
+                    <div class="card" data-category="fullstack" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="card-header">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <h3>Agenda de citas</h3>
+                        <p>Aplicación para agendar citas con validación de horarios y CRUD básico.</p>
+                        <div class="tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                            <span>Node.js</span>
+                            <span>MySQL</span>
+                        </div>
+                        <button class="btn-modal" data-project="agenda">Ver Detalles</button>
+                    </div>
+                    
+                    <div class="card" data-category="dashboard" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="card-header">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Dashboard de Productividad</h3>
+                        <p>Tablero para crear tareas, marcar progreso y ver estadísticas en tiempo real.</p>
+                        <div class="tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                        <button class="btn-modal" data-project="dashboard">Ver Detalles</button>
+                    </div>
+                </div>
+            </section>
+           
+            <!--CONTACTO-->
+            <section id="contacto" data-aos="fade-up">
+                <h2><i class="fas fa-envelope"></i> Contacto</h2>
+                <p>Estoy abierto a nuevas oportunidades y colaboraciones. No dudes en contactarme:</p>
+                
+                <div class="contact-info">
+                    <div class="contact-item" data-aos="fade-right">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:geovannyh636@gmail.com">geovannyh636@gmail.com</a>
+                    </div>
+                    <div class="contact-item" data-aos="fade-right" data-aos-delay="100">
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/Giovannyhdez" target="_blank">github.com/Giovannyhdez</a>
+                    </div>
+                    <div class="contact-item" data-aos="fade-right" data-aos-delay="200">
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://linkedin.com/in/denylson-giovanny-segura-hernandez-963a37397/" target="_blank">LinkedIn Profile</a>
+                    </div>
+                </div>
+            </section>
+       </main>
+
+        <!-- MODAL DE PROYECTOS -->
+        <div id="projectModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="modal-body"></div>
+            </div>
+        </div>
+
+        <!-- BACK TO TOP BUTTON -->
+        <button id="backToTop" class="back-to-top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+        <footer>
+            <p>&copy; 2026 Denylson Giovanny Segura Hernandez - Todos los derechos reservados</p>
+        </footer>
+
+        <!-- Scripts -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
